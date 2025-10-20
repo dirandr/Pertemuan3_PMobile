@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Pertemuan 3</string>
+
+    <string name="header">FORM PENDAFTARAN</string>
+
+    <string name="full_name">Full Name</string>
+    <string name="input_full_name">Enter your full name</string>
+
+    <string name="username">Username</string>
+    <string name="input_username">Enter your username</string>
+
+    <string name="age">Age</string>
+    <string name="input_age">Enter your age</string>
+
+    <string name="email">Email</string>
+    <string name="input_email">Enter your email</string>
+
+    <string name="gender">Gender</string>
+    <string name="laki_laki">Laki-laki</string>
+    <string name="perempuan">Perempuan</string>
+
+    <string name="password">Password</string>
+    <string name="input_password">Enter your password</string>
+
+    <string name="confirm_password">Confirm Password</string>
+    <string name="input_confirm_password">Re-enter your password</string>
+
+    <string name="submit">Submit</string>
+
+<!--    LAYAR KEDUA-->
+    <string name="header_layar2">HASIL PENDAFTARAN</string>
+
+    <string name="full_name2">Full name</string>
+    <string name="tampil_full_name">Tampil full name</string>
+
+    <string name="username2">Username</string>
+    <string name="tampil_username">Tampil username</string>
+
+    <string name="age2">Age</string>
+    <string name="tampil_age">Tampil age</string>
+
+    <string name="email2">Email</string>
+    <string name="tampil_email">Tampil email</string>
+
+    <string name="gender2">Gender</string>
+    <string name="tampil_jenis_kelamin">Tampil Jenis Kelamin</string>
+</resources>
